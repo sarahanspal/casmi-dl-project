@@ -1,0 +1,143 @@
+{
+  "metrics": {
+    "A. decoder ceiling (true FP) | all beams": {
+      "molecules": 300.0,
+      "top-1 %": 76.0,
+      "top-10 %": 88.0,
+      "Tanimoto@1": 0.929786080801292,
+      "max Tanimoto@10": 0.9645019703615323,
+      "MCES@1": 1.4271356783919598,
+      "MCES n": 199.0,
+      "MCES failed": 0.0,
+      "MRR": 0.8046230158730159,
+      "valid SMILES %": 75.8,
+      "no candidate": 2.0
+    },
+    "A. decoder ceiling (true FP) | formula filter": {
+      "molecules": 300.0,
+      "top-1 %": 82.66666666666667,
+      "top-10 %": 88.0,
+      "Tanimoto@1": 0.883537458304626,
+      "max Tanimoto@10": 0.8969571117829063,
+      "MCES@1": null,
+      "MCES n": 0.0,
+      "MCES failed": 0.0,
+      "MRR": 0.8511111111111112,
+      "valid SMILES %": 75.8,
+      "no candidate": 28.0
+    },
+    "A. decoder ceiling (true FP) | formula filter + fallback": {
+      "molecules": 300.0,
+      "top-1 %": 82.66666666666667,
+      "top-10 %": 88.0,
+      "Tanimoto@1": 0.9441661014050438,
+      "max Tanimoto@10": 0.9620773012695701,
+      "MCES@1": 1.0477386934673367,
+      "MCES n": 199.0,
+      "MCES failed": 0.0,
+      "MRR": 0.8511111111111112,
+      "valid SMILES %": 75.8,
+      "no candidate": 2.0
+    },
+    "B. formula given | all beams": {
+      "molecules": 300.0,
+      "top-1 %": 0.6666666666666667,
+      "top-10 %": 5.0,
+      "Tanimoto@1": 0.3540976770820293,
+      "max Tanimoto@10": 0.4328890995147308,
+      "MCES@1": 14.015151515151516,
+      "MCES n": 198.0,
+      "MCES failed": 0.0,
+      "MRR": 0.019055555555555555,
+      "valid SMILES %": 74.0,
+      "no candidate": 2.0
+    },
+    "B. formula given | formula filter": {
+      "molecules": 300.0,
+      "top-1 %": 2.3333333333333335,
+      "top-10 %": 5.0,
+      "Tanimoto@1": 0.08876244870964148,
+      "max Tanimoto@10": 0.09934732297036282,
+      "MCES@1": null,
+      "MCES n": 0.0,
+      "MCES failed": 0.0,
+      "MRR": 0.035555555555555556,
+      "valid SMILES %": 74.0,
+      "no candidate": 257.0
+    },
+    "B. formula given | formula filter + fallback": {
+      "molecules": 300.0,
+      "top-1 %": 2.3333333333333335,
+      "top-10 %": 5.0,
+      "Tanimoto@1": 0.36201960084586476,
+      "max Tanimoto@10": 0.4273601233536227,
+      "MCES@1": 13.79040404040404,
+      "MCES n": 198.0,
+      "MCES failed": 0.0,
+      "MRR": 0.035555555555555556,
+      "valid SMILES %": 74.0,
+      "no candidate": 2.0
+    },
+    "C. B3 CASMI setting | all beams": {
+      "molecules": 300.0,
+      "top-1 %": 0.6666666666666667,
+      "top-10 %": 5.0,
+      "Tanimoto@1": 0.3503879961838997,
+      "max Tanimoto@10": 0.42908715293633104,
+      "MCES@1": 14.0,
+      "MCES n": 198.0,
+      "MCES failed": 0.0,
+      "MRR": 0.019055555555555555,
+      "valid SMILES %": 73.76666666666667,
+      "no candidate": 2.0
+    },
+    "C. B3 CASMI setting | formula filter": {
+      "molecules": 300.0,
+      "top-1 %": 2.3333333333333335,
+      "top-10 %": 5.0,
+      "Tanimoto@1": 0.08876244870964148,
+      "max Tanimoto@10": 0.09934732297036282,
+      "MCES@1": null,
+      "MCES n": 0.0,
+      "MCES failed": 0.0,
+      "MRR": 0.035555555555555556,
+      "valid SMILES %": 73.76666666666667,
+      "no candidate": 257.0
+    },
+    "C. B3 CASMI setting | formula filter + fallback": {
+      "molecules": 300.0,
+      "top-1 %": 2.3333333333333335,
+      "top-10 %": 5.0,
+      "Tanimoto@1": 0.35830991994773514,
+      "max Tanimoto@10": 0.42355817677522273,
+      "MCES@1": 13.775252525252526,
+      "MCES n": 198.0,
+      "MCES failed": 0.0,
+      "MRR": 0.035555555555555556,
+      "valid SMILES %": 73.76666666666667,
+      "no candidate": 2.0
+    }
+  },
+  "encoder": {
+    "formula predictor": "msbuddy",
+    "formula top-1 %": 98.33333333333333,
+    "formula top-3 %": 99.0,
+    "fingerprint threshold": 0.3,
+    "MIST fingerprint Tanimoto, true formula": 0.4598276170464959,
+    "MIST fingerprint Tanimoto, predicted formula": 0.45617897777686967,
+    "molecules decoded": 300.0,
+    "MolForge mode": "train_from_scratch"
+  },
+  "settings": {
+    "RUN_SIZE": "full",
+    "MOLFORGE_MODE": "train_from_scratch",
+    "FP_BITS": 4096,
+    "BEAM_SIZE": 10,
+    "TOP_K_FORMULAS": 1,
+    "TANIMOTO_THRESHOLD": 0.7,
+    "n_train_molecules": 260769,
+    "MIST_MAX_EPOCHS": 20,
+    "MF_MAX_EPOCHS": 30,
+    "mces_solver": "COIN_CMD"
+  }
+}
