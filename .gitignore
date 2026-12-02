@@ -1,0 +1,33 @@
+# Datasets
+data/
+
+# Model checkpoints and weights
+/models/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Logs
+logs/
+*.log
+
+# Python environments and cache
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+envs/
+
+# Credentials
+.kaggle/
+kaggle.json
+access_token
+
+# Large downloaded packages
+*.whl
+*.zip
+
+# OS files
+.DS_Store
