@@ -1,0 +1,15 @@
+{
+  "aug": {
+    "val_tanimoto": 0.2961269350760015,
+    "test_tanimoto": 0.3067980780514669,
+    "val_covered": 186,
+    "test_covered": 184
+  },
+  "noaug": {
+    "val_tanimoto": 0.15190760691244803,
+    "test_tanimoto": 0.15296197981738285,
+    "val_covered": 186,
+    "test_covered": 184
+  },
+  "chosen": "aug"
+}

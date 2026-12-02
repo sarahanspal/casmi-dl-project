@@ -1,0 +1,20 @@
+{
+  "top1": 0.0,
+  "top10": 0.0,
+  "mrr25": 0.0,
+  "max_tanimoto10": 0.20143674755028276,
+  "mces1": 13.910714285714286,
+  "rerank_top1": 0.0,
+  "rerank_top10": 0.0,
+  "rerank_mrr25": 0.0,
+  "rerank_max_tanimoto10": 0.20143674755028276,
+  "rerank_mces1": 13.85969387755102,
+  "validity": 0.16597576530612246,
+  "n_candidates": 5.311224489795919,
+  "formula_in_guesses": 1.0,
+  "val_isomer_rank1": 0.22627737226277372,
+  "val_fp_tanimoto": 0.23855512824897862,
+  "val_alignment": 0.3014301518303451,
+  "val_alignment_random": 0.3271964443170296,
+  "minutes": 40.25803203582764
+}
