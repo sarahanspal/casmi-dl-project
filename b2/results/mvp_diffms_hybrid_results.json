@@ -1,0 +1,78 @@
+{
+  "model": "MVP x DiffMS-inspired hybrid prototype",
+  "seed": 2026,
+  "n_molecules": 274434,
+  "n_train_molecules": 246990,
+  "n_validation_molecules": 27444,
+  "max_spectra_per_molecule": 2,
+  "molecules_with_multi_spectrum_consensus": 164023,
+  "mvp_retrieval": {
+    "MRR@25": 0.2692614357319974,
+    "Top-1": 0.1538425137232633,
+    "Top-5": 0.39797463562369867,
+    "Top-25": 0.7040034071550255
+  },
+  "formula_exact_accuracy": 0.00047369188164990525,
+  "formula_mean_absolute_element_count_error": 0.739050464244469,
+  "diffusion_rerank_n": 200,
+  "mvp_history": [
+    {
+      "epoch": 1,
+      "train_total": 2.705808339201746,
+      "train_pair": 2.6834321752920394,
+      "train_formula": 0.14917441616020663,
+      "val_pair": 2.3667833716163544,
+      "val_formula": 0.040969056995598586
+    },
+    {
+      "epoch": 2,
+      "train_total": 2.270322791341983,
+      "train_pair": 2.2651861517130945,
+      "train_formula": 0.034244248536846184,
+      "val_pair": 2.161217701740754,
+      "val_formula": 0.03011644708474616
+    },
+    {
+      "epoch": 3,
+      "train_total": 2.1095546786727666,
+      "train_pair": 2.1051281758867173,
+      "train_formula": 0.0295100122338813,
+      "val_pair": 2.022613337545684,
+      "val_formula": 0.028712483722117398
+    },
+    {
+      "epoch": 4,
+      "train_total": 1.9827312075372001,
+      "train_pair": 1.9784487036727012,
+      "train_formula": 0.028550022122664723,
+      "val_pair": 1.9302038198862321,
+      "val_formula": 0.02791062831913397
+    },
+    {
+      "epoch": 5,
+      "train_total": 1.890527525446087,
+      "train_pair": 1.8863191333698095,
+      "train_formula": 0.028055944429562326,
+      "val_pair": 1.8674950049473689,
+      "val_formula": 0.027546475304937586
+    },
+    {
+      "epoch": 6,
+      "train_total": 1.818091428011123,
+      "train_pair": 1.8139408529345376,
+      "train_formula": 0.027670498897306318,
+      "val_pair": 1.7984517918322191,
+      "val_formula": 0.027099727985116985
+    }
+  ],
+  "checkpoints": {
+    "mvp": "./mvp_four_view_encoder.pt",
+    "hybrid": "./mvp_diffms_hybrid.pt"
+  },
+  "limitations": [
+    "Prototype uses compact masked categorical edge diffusion, not full DiGress/DiffMS.",
+    "Graph diffusion decoder is formula-conditioned; test formula is predicted by an auxiliary head.",
+    "MVP consensus is built from at most two same-adduct/same-mode spectra per molecule.",
+    "Structures above MAX_NODES are excluded from the diffusion decoder but retained where possible for contrastive encoders."
+  ]
+}
