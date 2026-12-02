@@ -1,0 +1,243 @@
+{
+  "model": "B1 spectrum -> SMILES transformer (MassSpecGym-style)",
+  "seed": 2026,
+  "quick_test": false,
+  "split": "results/b1/b1_split.csv (Tanimoto-disjoint at 0.7)",
+  "n_train_molecules": 269869,
+  "n_val_molecules": 1000,
+  "n_test_molecules_evaluated": 1000,
+  "formula": "true formula given; samples with another formula dropped",
+  "n_samples_per_molecule": 100,
+  "max_candidates": 25,
+  "temperature": 1.0,
+  "metrics": {
+    "top1": 0.031,
+    "top10": 0.073,
+    "max_tanimoto10": 0.455936241185491,
+    "mces1": 10.275,
+    "mrr25": 0.047211520174012436,
+    "validity": 0.63888
+  },
+  "metrics_std_error": {
+    "top1": 0.005483527064679181,
+    "top10": 0.008230354715243976,
+    "max_tanimoto10": 0.006791568346468718,
+    "mces1": 0.1585197259129081,
+    "mrr25": 0.005915140590478601,
+    "validity": 0.004372787082269941
+  },
+  "valid_smiles_rate": 0.8597400000000001,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.2045023865245315,
+      "val_loss": 0.7978781275451183,
+      "minutes": 1.545225437482198
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.7855211341194543,
+      "val_loss": 0.6903288215398788,
+      "minutes": 1.5378683924674987
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.7164945229640669,
+      "val_loss": 0.6593763642013073,
+      "minutes": 1.5288652261098226
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.6792289256032127,
+      "val_loss": 0.6267462410032749,
+      "minutes": 1.5213948011398315
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.6534117826244288,
+      "val_loss": 0.6068853083997965,
+      "minutes": 1.5315335512161254,
+      "val_top1": 0.0,
+      "val_validity": 0.2875,
+      "val_valid_smiles": 0.7550000000000001
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.6339955237195525,
+      "val_loss": 0.5938584711402655,
+      "minutes": 1.5382378498713176
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.6180580593274634,
+      "val_loss": 0.5846069846302271,
+      "minutes": 1.539732829729716
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.6038574988155808,
+      "val_loss": 0.5632441863417625,
+      "minutes": 1.5376104911168416
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.5917955848660837,
+      "val_loss": 0.5561154838651419,
+      "minutes": 1.5293880303700764
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.5805566217617832,
+      "val_loss": 0.5519351456314325,
+      "minutes": 1.5273732781410216,
+      "val_top1": 0.0,
+      "val_validity": 0.4,
+      "val_valid_smiles": 0.7825
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.5706595252226064,
+      "val_loss": 0.5350613109767437,
+      "minutes": 1.5443446437517803
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.5615812073448022,
+      "val_loss": 0.5345312897115946,
+      "minutes": 1.5427162090937296
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.5537066275952495,
+      "val_loss": 0.5213185856118798,
+      "minutes": 1.5499369859695435
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.5461030563312212,
+      "val_loss": 0.5198800833895802,
+      "minutes": 1.5597156286239624
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.5392681940464455,
+      "val_loss": 0.511534615419805,
+      "minutes": 1.5484874884287516,
+      "val_top1": 0.0,
+      "val_validity": 0.505,
+      "val_valid_smiles": 0.8574999999999999
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.5330067888545221,
+      "val_loss": 0.5038126464933157,
+      "minutes": 1.5429611802101135
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.5272198424993844,
+      "val_loss": 0.49796792306005955,
+      "minutes": 1.5299744884173074
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.5221032396827958,
+      "val_loss": 0.49721510149538517,
+      "minutes": 1.5410691301027934
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.517130683148399,
+      "val_loss": 0.48939343076199293,
+      "minutes": 1.5332072893778483
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.512487589804241,
+      "val_loss": 0.4852328058332205,
+      "minutes": 1.5322430849075317,
+      "val_top1": 0.0,
+      "val_validity": 0.5750000000000001,
+      "val_valid_smiles": 0.865
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.5086989600322663,
+      "val_loss": 0.4877151697874069,
+      "minutes": 1.5258479038874309
+    },
+    {
+      "epoch": 22,
+      "train_loss": 0.505099002460893,
+      "val_loss": 0.4808300929144025,
+      "minutes": 1.5360984961191813
+    },
+    {
+      "epoch": 23,
+      "train_loss": 0.502004099378319,
+      "val_loss": 0.47545729111880064,
+      "minutes": 1.5355788826942445
+    },
+    {
+      "epoch": 24,
+      "train_loss": 0.4996528306551147,
+      "val_loss": 0.4738970808684826,
+      "minutes": 1.5158808946609497
+    },
+    {
+      "epoch": 25,
+      "train_loss": 0.49708913357803863,
+      "val_loss": 0.475906191393733,
+      "minutes": 1.521371873219808,
+      "val_top1": 0.0,
+      "val_validity": 0.61,
+      "val_valid_smiles": 0.8674999999999999
+    },
+    {
+      "epoch": 26,
+      "train_loss": 0.49548476189728197,
+      "val_loss": 0.4707672083750367,
+      "minutes": 1.5175209204355875
+    },
+    {
+      "epoch": 27,
+      "train_loss": 0.4940371118828605,
+      "val_loss": 0.4715136820450425,
+      "minutes": 1.5295281092325845
+    },
+    {
+      "epoch": 28,
+      "train_loss": 0.49309907338527664,
+      "val_loss": 0.4709713589400053,
+      "minutes": 1.527915930747986
+    },
+    {
+      "epoch": 29,
+      "train_loss": 0.49283133767237874,
+      "val_loss": 0.4707224275916815,
+      "minutes": 1.5367839773495993
+    },
+    {
+      "epoch": 30,
+      "train_loss": 0.492199692908708,
+      "val_loss": 0.47063610702753067,
+      "minutes": 1.54869038661321,
+      "val_top1": 0.05,
+      "val_validity": 0.6375,
+      "val_valid_smiles": 0.8499999999999999
+    }
+  ],
+  "model_config": {
+    "D_MODEL": 256,
+    "N_HEADS": 8,
+    "ENCODER_LAYERS": 4,
+    "DECODER_LAYERS": 4,
+    "FEEDFORWARD": 1024,
+    "DROPOUT": 0.1,
+    "USE_FORMULA": true,
+    "RANDOM_SMILES": true,
+    "BATCH_SIZE": 128,
+    "LR": 0.0003,
+    "EPOCHS": 30
+  }
+}
